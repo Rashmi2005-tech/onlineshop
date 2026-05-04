@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TechZone Gadget Store - Buy latest smartphones, laptops, wearables, headphones and gaming accessories at best prices.">
+<title>TechZone Gadget Store</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#0b1220;
+  color:#fff;
+  line-height:1.6;
+}
+
+header{
+  background:#0f172a;
+  padding:25px;
+  text-align:center;
+}
+
+header h1{
+  color:#38bdf8;
+  font-size:36px;
+}
+
+header p{
+  color:#cbd5e1;
+}
+
+nav{
+  background:#111827;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+nav a{
+  color:#fff;
+  padding:14px 18px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav a:hover{
+  background:#38bdf8;
+  color:#000;
+}
+
+.offer{
+  background:#f59e0b;
+  color:#000;
+  text-align:center;
+  padding:12px;
+  font-weight:bold;
+}
+
+.hero{
+  padding:70px 20px;
+  text-align:center;
+  background:
+  linear-gradient(rgba(11,18,32,0.75),rgba(11,18,32,0.85)),
+  url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80");
+  background-size:cover;
+  background-position:center;
+}
+
+.hero h2{
+  color:#38bdf8;
+  font-size:40px;
+}
+
+.hero p{
+  color:#e5e7eb;
+  font-size:18px;
+}
+
+.container{
+  padding:25px;
+}
+
+.category{
+  margin:45px 0;
+}
+
+.category h2{
+  border-left:5px solid #38bdf8;
+  padding-left:12px;
+  margin-bottom:20px;
+  color:#f8fafc;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#111827;
+  padding:15px;
+  border-radius:14px;
+  transition:0.3s;
+  box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 20px rgba(56,189,248,0.25);
+}
+
+.card img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.card h3{
+  margin-top:12px;
+  color:#fff;
+}
+
+.card p{
+  color:#cbd5e1;
+}
+
+.price{
+  color:#38bdf8 !important;
+  font-weight:bold;
+  font-size:18px;
+}
+
+.old-price{
+  text-decoration:line-through;
+  color:#94a3b8 !important;
+  margin-right:8px;
+}
+
+.status{
+  color:#22c55e !important;
+  font-weight:bold;
+}
+
+.badge{
+  display:inline-block;
+  background:#ef4444;
+  color:#fff;
+  padding:4px 9px;
+  font-size:12px;
+  border-radius:5px;
+  margin-bottom:8px;
+}
+
+.discount{
+  background:#22c55e;
+}
+
+footer{
+  background:#0f172a;
+  text-align:center;
+  padding:25px;
+  margin-top:35px;
+  color:#cbd5e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>TechZone Gadget Store</h1>
+  <p>Your Trusted Destination for Latest Electronics</p>
+</header>
+
+<nav>
+  <a href="#new">New Arrivals</a>
+  <a href="#discount">Discount Promotion</a>
+  <a href="#phones">Smartphones</a>
+  <a href="#laptops">Laptops</a>
+  <a href="#audio">Audio</a>
+  <a href="#wear">Wearables</a>
+  <a href="#gaming">Gaming</a>
+</nav>
+
+<div class="offer">
+  🔥 Special Offer: Up to 40% OFF + Free Delivery on Selected Items | New Arrivals Available Now
+</div>
+
+<section class="hero">
+  <h2>Explore Latest Technology</h2>
+  <p>High quality gadgets at affordable prices</p>
+</section>
+
+<div class="container">
+
+<section id="new" class="category">
+<h2>New Arrivals</h2>
+<div class="grid">
+
+<div class="card">
+<span class="badge">New Arrival</span>
+<img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80" alt="New Smartphone">
+<h3>Nova Edge Smartphone</h3>
+<p>Latest 5G smartphone with ultra-clear display</p>
+<p class="price">$899</p>
+<p class="status">Available Now</p>
+</div>
+
+<div class="card">
+<span class="badge">New Arrival</span>
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80" alt="New Laptop">
+<h3>ProBook Slim 2026</h3>
+<p>Modern laptop for work, study and entertainment</p>
+<p class="price">$1199</p>
+<p class="status">Available Now</p>
+</div>
+
+<div class="card">
+<span class="badge">New Arrival</span>
+<img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=800&q=80" alt="Smart Watch">
+<h3>SmartWatch Active X</h3>
+<p>Advanced fitness and health tracking features</p>
+<p class="price">$249</p>
+<p class="status">Available Now</p>
+</div>
+
+</div>
+</section>
+
+<section id="discount" class="category">
+<h2>Discount Promotion</h2>
+<div class="grid">
+
+<div class="card">
+<span class="badge discount">30% OFF</span>
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="Headphones">
+<h3>Premium Headphones</h3>
+<p>High quality wireless headphones with deep bass</p>
+<p><span class="old-price">$199</span> <span class="price">$139</span></p>
+<p class="status">Promotion Available</p>
+</div>
+
+<div class="card">
+<span class="badge discount">25% OFF</span>
+<img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=800&q=80" alt="Gaming Console">
+<h3>Gaming Console Pro</h3>
+<p>Next-level gaming experience for all gamers</p>
+<p><span class="old-price">$499</span> <span class="price">$374</span></p>
+<p class="status">Promotion Available</p>
+</div>
+
+<div class="card">
+<span class="badge discount">40% OFF</span>
+<img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80" alt="Gaming Mouse">
+<h3>RGB Gaming Mouse</h3>
+<p>Fast response mouse with high precision sensor</p>
+<p><span class="old-price">$79</span> <span class="price">$47</span></p>
+<p class="status">Promotion Available</p>
+</div>
+
+</div>
+</section>
+
+<section id="phones" class="category">
+<h2>Smartphones</h2>
+<div class="grid">
+
+<div class="card">
+<span class="badge">New</span>
+<img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80" alt="Smartphone">
+<h3>Galaxy Z Ultra</h3>
+<p>High performance AMOLED display smartphone</p>
+<p class="price">$799</p>
+<p class="status">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603891128711-11b4b03bb138?auto=format&fit=crop&w=800&q=80" alt="iPhone">
+<h3>iPhone Pro Max</h3>
+<p>Advanced camera system and fast processor</p>
+<p class="price">$1099</p>
+<p class="status">Limited Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80" alt="Smartphone">
+<h3>Redmi Note X</h3>
+<p>Budget friendly smartphone with good performance</p>
+<p class="price">$299</p>
+<p class="status">In Stock</p>
+</div>
+
+</div>
+</section>
+
+<section id="laptops" class="category">
+<h2>Laptops</h2>
+<div class="grid">
+
+<div class="card">
+<span class="badge">Hot</span>
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80" alt="Laptop">
+<h3>UltraBook Air</h3>
+<p>Lightweight and powerful performance laptop</p>
+<p class="price">$999</p>
+<p class="status">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800&q=80" alt="Gaming Laptop">
+<h3>Gaming Beast X</h3>
+<p>High-end gaming laptop with RTX graphics</p>
+<p class="price">$1499</p>
+<p class="status">Limited Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="Student Laptop">
+<h3>Student Laptop</h3>
+<p>Best for education and office work</p>
+<p class="price">$499</p>
+<p class="status">In Stock</p>
+</div>
+
+</div>
+</section>
+
+<section id="audio" class="category">
+<h2>Audio & Headphones</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="Headphones">
+<h3>Noise Cancelling Headphones</h3>
+<p>Premium sound with deep bass</p>
+<p class="price">$199</p>
+<p class="status">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80" alt="Speaker">
+<h3>Bluetooth Speaker Boom</h3>
+<p>Portable speaker with strong bass</p>
+<p class="price">$89</p>
+<p class="status">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80" alt="Earbuds">
+<h3>Wireless Earbuds Pro</h3>
+<p>Compact design with clear sound</p>
+<p class="price">$129</p>
+<p class="status">Limited Stock</p>
+</div>
+
+</div>
+</section>
+
+<section id="wear" class="category">
+<h2>Smartwatches / Wearables</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=800&q=80" alt="Smart Watch">
+<h3>SmartWatch Fit+</h3>
+<p>Fitness tracking and health monitoring</p>
+<p class="price">$149</p>
+<p class="status">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=800&q=80" alt="Smartwatch">
+<h3>TechWear Series 5</h3>
+<p>Stylish smartwatch with GPS</p>
+<p class="price">$199</p>
+<p class="status">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?auto=format&fit=crop&w=800&q=80" alt="Fitness Band">
+<h3>Health Band Pro</h3>
+<p>Tracks sleep and fitness activity</p>
+<p class="price">$99</p>
+<p class="status">In Stock</p>
+</div>
+
+</div>
+</section>
+
+<section id="gaming" class="category">
+<h2>Gaming Accessories</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=800&q=80" alt="Controller">
+<h3>Pro Gaming Controller</h3>
+<p>Fast response and ergonomic design</p>
+<p class="price">$59</p>
+<p class="status">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?auto=format&fit=crop&w=800&q=80" alt="Keyboard">
+<h3>RGB Mechanical Keyboard</h3>
+<p>Colorful lighting effects</p>
+<p class="price">$89</p>
+<p class="status">Limited Stock</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80" alt="Gaming Mouse">
+<h3>Gaming Mouse Xtreme</h3>
+<p>High precision sensor for gamers</p>
+<p class="price">$49</p>
+<p class="status">In Stock</p>
+</div>
+
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 TechZone Gadget Store | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
